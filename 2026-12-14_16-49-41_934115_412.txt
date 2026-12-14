@@ -1,0 +1,1468 @@
+# Terminal Full Output
+# Terminal: verify
+# Command: gh run view 49339399712 --log-failed
+# PID: 412
+# Timestamp: 2026-12-14_16-49-41.934115
+# Original Length: 186002 characters
+# ----------------------------------------
+
+ubuntu@sandbox:/tmp/tmp.qUBFtidJlu/azx$ gh run view 49339399712 --log-failed
+Lint and validate	Run Super-Linter	﻿2026-12-14T16:48:34.0605135Z ##[group]Run super-linter/super-linter@v9.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:34.0605636Z env:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:34.0607712Z   GITHUB_TOKEN: ***
+Lint and validate	Run Super-Linter	2026-12-14T16:48:34.0608017Z   VALIDATE_ALL_CODEBASE: true
+Lint and validate	Run Super-Linter	2026-12-14T16:48:34.0608253Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:34.0685723Z ##[command]/usr/bin/docker run --name ghcriosuperlintersuperlinterv900_61c4fb --label 728b02 --workdir /github/workspace --rm -e "GITHUB_TOKEN" -e "VALIDATE_ALL_CODEBASE" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "GITHUB_ARTIFACTS" -e "GITHUB_ARTIFACTS_LIST" -e "RUNNER_OS" -e "RUNNER_ARCH" -e "RUNNER_NAME" -e "RUNNER_ENVIRONMENT" -e "RUNNER_TOOL_CACHE" -e "RUNNER_TEMP" -e "RUNNER_WORKSPACE" -e "ACTIONS_RUNTIME_URL" -e "ACTIONS_RUNTIME_TOKEN" -e "ACTIONS_CACHE_URL" -e "ACTIONS_RESULTS_URL" -e "ACTIONS_CACHE_MODE" -e "ACTIONS_ORCHESTRATION_ID" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work/_temp":"/github/runner_temp" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" -v "/home/runner/work/_temp/_runner_file_commands":"/github/file_commands" -v "/home/runner/work/azx/azx":"/github/workspace" ghcr.io/super-linter/super-linter:v9.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.2051666Z ##[group]Super-Linter initialization
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3191082Z 2026-12-14 16:48:40 [INFO]   --------------------------------------------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3191526Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3191790Z                               /@@#///////@@/(@//@%/(@.@(       @@
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3192245Z                           @@//////////////////////////////#*  @@@
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3192594Z                         @////@//(///////////@@@@@///@//@/@**//@@(
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3192968Z                       @///////@///////////////@@@@    (           @,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3193334Z                      @/(&/@////////////////////                     @
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3193660Z                     @////////////////////////@@                      @
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3194036Z                   @%////////(//////////%/////&@            @@       *,@           ______________
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3194376Z              @@@@@/@/#/////(&//////////////////                       .@         /              \
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3194748Z         *@@@@@.    .%///(//@//////////////////&.   .@@,                 @%      / Don't mind me  \
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3195094Z       @@%           .&@&&/@.@//&/////(//////////    @@@@@@@@@         .. &@    / I'm just looking \
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3195615Z     @@%               @@@@@   @&/////////////////#   @/       V  @@/ ,@@@ @   <  for some trash... |
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3196041Z @@@%                   @@@@        .%@@@@//////#@ @   @@         @     .,.     \__________________/
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3196373Z                                           @@@/@(  (@@@@% @/\      %
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3196711Z                                            @@@@(    .     .@@/\   #
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3196986Z                                              @                  %@%
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3197145Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3197308Z --------------------------------------------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3213775Z 2026-12-14 16:48:40 [INFO]   ---------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3236690Z 2026-12-14 16:48:40 [INFO]    Super-linter
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3257740Z 2026-12-14 16:48:40 [INFO]    - Image Creation Date: 2026-10-01T14:41:33Z
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3278874Z 2026-12-14 16:48:40 [INFO]    - Image Revision: 2da136927bd4a73596db63044b504547c62cb854
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3302154Z 2026-12-14 16:48:40 [INFO]    - Image Version: 9.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3323026Z 2026-12-14 16:48:40 [INFO]   ---------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3344486Z 2026-12-14 16:48:40 [INFO]   ---------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3366120Z 2026-12-14 16:48:40 [INFO]    Super-Linter source code can be found at:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3389387Z 2026-12-14 16:48:40 [INFO]    - https://github.com/super-linter/super-linter
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3410230Z 2026-12-14 16:48:40 [INFO]   ---------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3432860Z 2026-12-14 16:48:40 [INFO]   - Validating all files in code base...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3472787Z 2026-12-14 16:48:40 [INFO]   This version of Super-linter includes the following tools:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3473320Z [ANSIBLE] ansible-lint: 26.8.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3473696Z [ARM] arm-ttk: 0.27
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3473935Z [BASH] shellcheck: 0.11.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3474277Z [BASH_EXEC] bash-exec: Version command not supported
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3474601Z [BIOME_FORMAT] biome: 2.5.14
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3474877Z [BIOME_LINT] biome: 2.5.14
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3475167Z [CHECKOV] checkov: 3.3.19
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3475592Z [CLANG_FORMAT] clang-format: 22.1.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3475983Z [CLOJURE] clj-kondo: v2026.08.04
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3476596Z [CLOUDFORMATION] cfn-lint: 1.56.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3476933Z [COFFEESCRIPT] coffeelint: 5.2.11
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3477210Z [CPP] cpplint: 2.0.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3477436Z [CSHARP] dotnet: 10.0.401
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3477688Z [CSS] stylelint: 17.15.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3477906Z [CSS_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3478180Z [DART] dart: 3.13.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3478405Z [DOCKERFILE_HADOLINT] hadolint: 2.15.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3478689Z [DOTNET_SLN_FORMAT_ANALYZERS] dotnet: 10.0.401
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3478980Z [DOTNET_SLN_FORMAT_STYLE] dotnet: 10.0.401
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3479264Z [DOTNET_SLN_FORMAT_WHITESPACE] dotnet: 10.0.401
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3479565Z [EDITORCONFIG] editorconfig-checker: v4.0.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3479847Z [ENV] dotenv-linter: 4.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3480121Z [GITHUB_ACTIONS] actionlint: 1.7.12
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3480379Z [GITHUB_ACTIONS_ZIZMOR] zizmor: 1.30.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3480626Z [GITLEAKS] gitleaks: v8.30.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3480912Z [GIT_COMMITLINT] commitlint: @commitlint/cli@21.2.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3481245Z [GIT_MERGE_CONFLICT_MARKERS] git-merge-conflict-markers: 1.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3481567Z [GOOGLE_JAVA_FORMAT] google-java-format: 1.36.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3481891Z [GO] golangci-lint: 2.13.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3482127Z [GO_MODULES] golangci-lint: 2.13.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3482380Z [GO_RELEASER] goreleaser: 2.18.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3482671Z [GRAPHQL_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3482914Z [GROOVY] npm-groovy-lint: 18.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3483166Z [HTML] htmlhint: 1.9.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3483390Z [HTML_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3483664Z [JAVASCRIPT_ES] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3484016Z [JAVASCRIPT_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3484269Z [JAVA] checkstyle: 14.1.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3484529Z [JSCPD] jscpd: 5.3.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3484746Z [JSONC] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3484989Z [JSONC_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3485232Z [JSON] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3485607Z [JSON_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3485903Z [JSX] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3486128Z [JSX_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3486348Z [KOTLIN] ktlint: 1.8.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3486621Z [KUBERNETES_KUBECONFORM] kubeconform: v0.8.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3486884Z [LATEX] chktex: v1.7.10
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3487350Z [LUA] lua: 5.4.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3487567Z [MARKDOWN] markdownlint: 0.49.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3487834Z [MARKDOWN_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3488108Z [NATURAL_LANGUAGE] textlint: v15.8.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3488427Z [OPENAPI] spectral: 6.16.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3488664Z [PERL] perl: (v5.42.2)
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3488894Z [PHP_BUILTIN] php: 8.5.11
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3489138Z [PHP_PHPCS] phpcs: 4.0.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3489381Z [PHP_PHPSTAN] phpstan: 2.2.16
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3489686Z [PHP_PSALM] psalm: 6.18.1@79465b8dc674127f442ae31ea114c11bc4dd7ed6
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3490029Z [POWERSHELL] pwsh: 7.6.6
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3490275Z [PRE_COMMIT] pre-commit: 4.6.2
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3490535Z [PROTOBUF] protolint: 0.57.0(6da4902)
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3490794Z [PYTHON_BLACK] black: 26.5.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3491028Z [PYTHON_FLAKE8] flake8: 7.3.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3491254Z [PYTHON_ISORT] isort: 9.0.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3491501Z [PYTHON_MYPY] mypy: 2.3.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3491754Z [PYTHON_PYLINT] pylint: 4.0.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3491989Z [PYTHON_RUFF] ruff: 0.16.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3492229Z [PYTHON_RUFF_FORMAT] ruff: 0.16.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3492513Z [RENOVATE] renovate-config-validator: 44.114.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3492806Z [RUBY] rubocop: 1.91.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3493040Z [RUST_2015] rustfmt: 1.9.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3493271Z [RUST_2018] rustfmt: 1.9.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3493499Z [RUST_2021] rustfmt: 1.9.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3493720Z [RUST_2024] rustfmt: 1.9.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3493959Z [RUST_CLIPPY] clippy: 0.1.96
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3494199Z [R] R: 4.6.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3494395Z [SCALAFMT] scalafmt: 3.11.5
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3494668Z [SHELL_SHFMT] shfmt: v3.14.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3494899Z [SNAKEMAKE_LINT] snakemake: 9.27.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3495160Z [SNAKEMAKE_SNAKEFMT] snakefmt: 2.0.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3495571Z [SPELL_CODESPELL] codespell: 2.4.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3495825Z [SQLFLUFF] sqlfluff: 4.3.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3496090Z [STATES] asl-validator: 4.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3496326Z [TERRAFORM_FMT] terraform: 1.16.3
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3496574Z [TERRAFORM_TFLINT] tflint: 0.64.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3496840Z [TERRAGRUNT] terragrunt: v1.1.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3497137Z [TRIVY] trivy: 0.74.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3497414Z [TSX] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3497639Z [TYPESCRIPT_ES] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3497897Z [TYPESCRIPT_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3498178Z [VUE] eslint: v9.39.4
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3498407Z [VUE_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3498652Z [XML] xmllint: 21309
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3498869Z [YAML] yamllint: 1.38.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.3499085Z [YAML_PRETTIER] prettier: 3.9.8
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.4144565Z 2026-12-14 16:48:40 [INFO]   The default branch for this repository is set to: main
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.4286819Z 2026-12-14 16:48:40 [INFO]   Successfully found GITHUB_EVENT_PATH: /github/workflow/event.json]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.4368992Z 2026-12-14 16:48:40 [INFO]   Successfully found GITHUB_SHA: 1ba56b55d0e3be2d81059923001a3a599aed6073
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5036701Z 2026-12-14 16:48:40 [INFO]   Successfully found GITHUB_TOKEN.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5057927Z 2026-12-14 16:48:40 [INFO]   Successfully found GITHUB_REPOSITORY: 3zabod/azx
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5078903Z 2026-12-14 16:48:40 [INFO]   Successfully found GITHUB_RUN_ID 49339399712
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5258357Z 2026-12-14 16:48:40 [WARN]   ENABLE_GITHUB_ACTIONS_STEP_SUMMARY is set to true, ENABLE_GITHUB_PULL_REQUEST_SUMMARY_COMMENT is set to true, but SAVE_SUPER_LINTER_SUMMARY is set to false. Set SAVE_SUPER_LINTER_SUMMARY to true if you set ENABLE_GITHUB_ACTIONS_STEP_SUMMARY or ENABLE_GITHUB_PULL_REQUEST_SUMMARY_COMMENT to true.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5399527Z 2026-12-14 16:48:40 [INFO]   --------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:40.5420622Z 2026-12-14 16:48:40 [INFO]   Validating the configuration
+Lint and validate	Run Super-Linter	2026-12-14T16:48:41.4061382Z .git
+Lint and validate	Run Super-Linter	2026-12-14T16:48:41.8831470Z 2026-12-14 16:48:41 [WARN]   Git commit message validation with commitlint is enabled, but no commitlint configuration file is available. Disabling commitlint. To suppress this message, either disable Git commit validation by setting VALIDATE_GIT_COMMITLINT to false in your Super-linter configuration, or provide a commitlint configuration file.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:43.7038052Z 2026-12-14 16:48:43 [INFO]   Building the list of files and directories to check
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0067668Z 2026-12-14 16:48:44 [INFO]   Successfully gathered list of files...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0123407Z 2026-12-14 16:48:44 [WARN]   Black and Ruff are both enabled, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0153397Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for CSS, SCSS, and SASS files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0181567Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for GraphQL files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0210240Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for HTML files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0238351Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for JavaScript files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0266752Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for JSON files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0295709Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for JSONC and JSON5 files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0323319Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for JSX files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0352227Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for TypeScript files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0380289Z 2026-12-14 16:48:44 [WARN]   Biome format and Prettier are both enabled for Vue files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0409185Z 2026-12-14 16:48:44 [WARN]   Biome lint and Stylelint are both enabled for CSS, SCSS, and SASS files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0437449Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for JavaScript files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0465572Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for JSON files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0493556Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for JSONC and JSON5 files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0522062Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for JSX files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0552236Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for TSX files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0580415Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for TypeScript files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0608595Z 2026-12-14 16:48:44 [WARN]   Biome lint and ESLint are both enabled for Vue files, and might conflict with each other. To avoid potential conflicts, keep only one of the two enabled, and disable the other.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:44.0710167Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3021906Z 2026-12-14 16:48:55 [INFO]   ----------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3047445Z 2026-12-14 16:48:55 [INFO]   ----------------------------------------------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3376677Z ##[group]BIOME_FORMAT
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3429007Z 2026-12-14 16:48:55 [ERROR]   Errors found in BIOME_FORMAT
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3458288Z 2026-12-14 16:48:55 [ERROR]   Stdout contents for BIOME_FORMAT:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3459322Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3459759Z Checked 1 file in 5ms. No fixes applied.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3460139Z Found 1 error.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3460410Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3492128Z 2026-12-14 16:48:55 [ERROR]   Stderr contents for BIOME_FORMAT:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3492808Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3494131Z federationProvider[1].json format ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3494646Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3494898Z   × Formatter would have printed the following content:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3495588Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3496407Z     1    │ - ...online.com","graph":"https://graph.microsoft.com"}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3496855Z        1 │ + {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3497301Z        2 │ + → "environment":·"Global",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3497648Z        3 │ + → "endpoint":·[
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3497917Z        4 │ + → → {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3498176Z        5 │ + → → → "type":·"MSA",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3498586Z        6 │ + → → → "authentication_endpoint":·"https://login.live.com/oauth20_authorize.srf",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3499119Z        7 │ + → → → "token_endpoint":·"https://login.live.com/oauth20_token.srf"
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3499496Z        8 │ + → → },
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3499729Z        9 │ + → → {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3499987Z       10 │ + → → → "type":·"OrgId",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3500438Z       11 │ + → → → "authentication_endpoint":·"https://login.microsoftonline.com/common/oauth2/authorize",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3501019Z       12 │ + → → → "token_endpoint":·"https://login.microsoftonline.com/common/oauth2/token"
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3501377Z       13 │ + → → }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3501589Z       14 │ + → ],
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3501907Z       15 │ + → "tenantId":·"9cd80435-793b-4f48-844b-6b3f37d1c1f3",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3502282Z       16 │ + → "authority_host":·"login.microsoftonline.com",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3502657Z       17 │ + → "graph":·"https://graph.microsoft.com"
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3502936Z       18 │ + }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3503189Z       19 │ + 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3503448Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3503540Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3503842Z format ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3504122Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3504264Z   × Some errors were emitted while running checks.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3504524Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.3504689Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7418481Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7419440Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7419983Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7420355Z   "id": 61542364329,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7420609Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDX0qQ",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7420885Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7421350Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7422070Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7422440Z   "context": "--> Linted: BIOME_FORMAT",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7422813Z   "created_at": "2026-12-14T16:48:55Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7423088Z   "updated_at": "2026-12-14T16:48:55Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7423339Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7423558Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7423789Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7424027Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7424379Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7424731Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7425007Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7425339Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7425905Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7426409Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7427007Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7427520Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7428020Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7428538Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7428970Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7429451Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7429932Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7430311Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7430551Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7430820Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7431074Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7431279Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7447944Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7559464Z ##[group]BIOME_LINT
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7612436Z 2026-12-14 16:48:55 [ERROR]   Errors found in BIOME_LINT
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7643991Z 2026-12-14 16:48:55 [ERROR]   Stdout contents for BIOME_LINT:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7644419Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7644893Z The number of diagnostics exceeds the limit allowed. Use --max-diagnostics to increase it.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7645282Z Diagnostics not shown: 72.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7645714Z Checked 2 files in 108ms. No fixes applied.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7645985Z Found 17 errors.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7646188Z Found 53 warnings.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7646420Z Found 22 infos.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7646608Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7709120Z 2026-12-14 16:48:55 [ERROR]   Stderr contents for BIOME_LINT:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7709754Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7710675Z index[1].html:4:142 lint/complexity/useArrowFunction  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7711112Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7711403Z   ! This function expression can be turned into an arrow function.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7711828Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7712115Z     2 │ <html lang="ar" dir="rtl">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7712469Z     3 │ <head>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7713071Z   > 4 │ ...ntent="#102c43"><script>(function(){var theme=null;try{theme=localStorage.getItem('bousla-theme')}ca...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7713592Z       │                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7713916Z     5 │ <style>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7714537Z     6 │ @font-face{font-family:"Thmanyah Sans";src:url("/fonts/thmanyah-sans/thmanyahsans-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7715240Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7715759Z   i Function expressions that don't use this can be turned into arrow functions.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7716221Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7716478Z   i Safe fix: Use an arrow function instead.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7716831Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7718182Z   - (function(){var·theme=null;try{theme=localStorage.getItem('bousla-theme')}catch(e){}if(theme!=='dark'&&theme!=='light'){try{theme=window.matchMedia('(prefers-color-scheme:·dark)').matches?'dark':'light'}catch(e){theme='light'}}if(theme==='dark')document.documentElement.classList.add('dark')})();
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7720251Z   + (()=>·{var·theme=null;try{theme=localStorage.getItem('bousla-theme')}catch(e){}if(theme!=='dark'&&theme!=='light'){try{theme=window.matchMedia('(prefers-color-scheme:·dark)').matches?'dark':'light'}catch(e){theme='light'}}if(theme==='dark')document.documentElement.classList.add('dark')})();
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7721299Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7721429Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7721786Z index[1].html:11:8031 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7722129Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7722220Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7722545Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7723125Z      9 │ @font-face{font-family:"Thmanyah Sans";src:url("/fonts/thmanyah-sans/thmanyahsans-Bold.otf") format("opentype");font-weight:700 800;font-style:normal;font-display:swap}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7724055Z     10 │ @font-face{font-family:"Thmanyah Sans";src:url("/fonts/thmanyah-sans/thmanyahsans-Black.woff2") format("woff2");font-weight:900;font-style:normal;font-display:swap}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7724691Z   > 11 │ ...:11px;margin:22px 0 10px}.hidden{display:none!important}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7725040Z        │                                                 ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7725702Z     12 │ @media(max-width:760px){.wrap{padding:0 14px}.hero{padding:38px 0 32px}.steps{grid-template-columns:...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7727069Z     13 │ @media print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7728158Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7728730Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7729298Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7729604Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7729920Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7730625Z     7 │ ...:11px;margin:22px·0·10px}.hidden{display:none!important}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7731221Z       │                                                 ---------- 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7731394Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7731688Z index[1].html:13:117 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7732008Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7732144Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7732426Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7732834Z     11 │ :root{--ink:#172f42;--muted:#657888;--navy:#102c43;--blue:#1e5268;--green:#16836a;--green2:#dff3eb;-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7733628Z     12 │ @media(max-width:760px){.wrap{padding:0 14px}.hero{padding:38px 0 32px}.steps{grid-template-columns:...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7735255Z   > 13 │ @media print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7736841Z        │                                                                                                                     ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7737490Z     14 │ 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7738083Z     15 │ .ai-card{border-top:3px solid var(--gold)}.ai-status{display:inline-flex;align-items:center;justify-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7738666Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7739418Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7740414Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7740692Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7740997Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7742334Z     9 │ @media·print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7743825Z       │                                                                                                                     ----------                                                                                                                                                                                                                                                   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7744289Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7744609Z index[1].html:13:152 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7744894Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7745021Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7745277Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7745868Z     11 │ :root{--ink:#172f42;--muted:#657888;--navy:#102c43;--blue:#1e5268;--green:#16836a;--green2:#dff3eb;-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7746484Z     12 │ @media(max-width:760px){.wrap{padding:0 14px}.hero{padding:38px 0 32px}.steps{grid-template-columns:...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7747817Z   > 13 │ @media print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7749041Z        │                                                                                                                                                        ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7749400Z     14 │ 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7749836Z     15 │ .ai-card{border-top:3px solid var(--gold)}.ai-status{display:inline-flex;align-items:center;justify-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7750226Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7750740Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7751292Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7751490Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7751795Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7752933Z     9 │ @media·print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7754431Z       │                                                                                                                                                        ----------                                                                                                                                                                                                                
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7754885Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7755253Z index[1].html:13:284 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7755927Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7756126Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7756487Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7756966Z     11 │ :root{--ink:#172f42;--muted:#657888;--navy:#102c43;--blue:#1e5268;--green:#16836a;--green2:#dff3eb;-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7757634Z     12 │ @media(max-width:760px){.wrap{padding:0 14px}.hero{padding:38px 0 32px}.steps{grid-template-columns:...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7759056Z   > 13 │ @media print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7760788Z        │                                                                                                                                                                                                                                                                                            ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7761342Z     14 │ 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7761752Z     15 │ .ai-card{border-top:3px solid var(--gold)}.ai-status{display:inline-flex;align-items:center;justify-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7762192Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7762754Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7763483Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7763801Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7764117Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7766062Z     9 │ @media·print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7767890Z       │                                                                                                                                                                                                                                                                                            ----------                                                                            
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7768353Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7768640Z index[1].html:13:358 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7769026Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7769132Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7769391Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7769786Z     11 │ :root{--ink:#172f42;--muted:#657888;--navy:#102c43;--blue:#1e5268;--green:#16836a;--green2:#dff3eb;-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7770367Z     12 │ @media(max-width:760px){.wrap{padding:0 14px}.hero{padding:38px 0 32px}.steps{grid-template-columns:...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7771714Z   > 13 │ @media print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7773136Z        │                                                                                                                                                                                                                                                                                                                                                                      ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7773649Z     14 │ 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7774058Z     15 │ .ai-card{border-top:3px solid var(--gold)}.ai-status{display:inline-flex;align-items:center;justify-...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7774599Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7775105Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7775822Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7776100Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7776357Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7777610Z     9 │ @media·print{body{background:white;color:#172f42}.top-actions,.btnrow,.ethics,.board-controls,.no-print{display:none!important}.hero{background:#102c43!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid}.results{display:block!important}.main{padding-bottom:0}.wrap{max-width:none}.board{display:none!important}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7779135Z       │                                                                                                                                                                                                                                                                                                                                                                      ----------  
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7779587Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7779896Z index[1].html:22:41 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7780299Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7780405Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7780688Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7781253Z     20 │ body{background:linear-gradient(180deg,#f2f6f4 0,#f7f9f8 480px);font-family:"Thmanyah Sans",sans-ser...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7782079Z     21 │ body.dark{--paper:#0d1f29;--white:#142c37;--ink:#e1edf0;--muted:#a7bac0;--navy:#0d1f29;--line:#2e475...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7782764Z   > 22 │ :focus-visible{outline:3px solid #d5ae57!important;outline-offset:2px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7783154Z        │                                         ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7783632Z     23 │ @media(max-width:760px){.top-meta{gap:6px}.top-meta>span{display:none}.navin{gap:9px;min-height:48px...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7784457Z     24 │ @media(min-width:761px) and (max-width:1050px){.hero-layout{grid-template-columns:1fr 260px}.steps{gap:5px}.step{padding:7px}.step i{font-size:9px}.navin{gap:15px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7785135Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7785998Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7786756Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7787000Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7787261Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7787623Z     5 │ :focus-visible{outline:3px·solid·#d5ae57!important;outline-offset:2px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7788107Z       │                                         ----------                    
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7788314Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7788603Z index[1].html:25:56 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7789001Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7789284Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7789652Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7790232Z     23 │ @media(max-width:760px){.top-meta{gap:6px}.top-meta>span{display:none}.navin{gap:9px;min-height:48px...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7791465Z     24 │ @media(min-width:761px) and (max-width:1050px){.hero-layout{grid-template-columns:1fr 260px}.steps{gap:5px}.step{padding:7px}.step i{font-size:9px}.navin{gap:15px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7793267Z   > 25 │ @media print{.app-nav,.hero-art,.hero-tags{display:none!important}.hero{background:#fff!important;color:#172f42;border-bottom:1px solid #aaa}.hero h1{color:#12394b}.process-bar{box-shadow:none}.card{border:1px solid #ccc}.ethics{position:static;margin-top:10px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7794531Z        │                                                        ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7795179Z     26 │ /* Theme tokens cover page, forms, data displays and all dashboard surfaces. */
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7797211Z     27 │ :root{--page-bg:#f2f6f4;--surface:#fff;--surface-soft:#f8faf9;--surface-raised:#fcfdfc;--text:#183447;--text-muted:#647987;--border:#dce7e3;--accent:#147a68;--accent-soft:#e4f3ed;--hero-start:#f7f9f6;--hero-end:#edf4f1;--hero-ink:#183447;--field-bg:#fbfcfb;--table-head:#58707c;--chart-track:#dce7e3;--shadow-soft:0 7px 22px #193d4d09;color-scheme:light}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7798481Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7799004Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7799581Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7799797Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7800044Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7800949Z     8 │ @media·print{.app-nav,.hero-art,.hero-tags{display:none!important}.hero{background:#fff!important;color:#172f42;border-bottom:1px·solid·#aaa}.hero·h1{color:#12394b}.process-bar{box-shadow:none}.card{border:1px·solid·#ccc}.ethics{position:static;margin-top:10px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7802420Z       │                                                        ----------                                                                                                                                                                                                     
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7802945Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7803355Z index[1].html:25:88 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7803770Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7803911Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7804243Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7804783Z     23 │ @media(max-width:760px){.top-meta{gap:6px}.top-meta>span{display:none}.navin{gap:9px;min-height:48px...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7805792Z     24 │ @media(min-width:761px) and (max-width:1050px){.hero-layout{grid-template-columns:1fr 260px}.steps{gap:5px}.step{padding:7px}.step i{font-size:9px}.navin{gap:15px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7806973Z   > 25 │ @media print{.app-nav,.hero-art,.hero-tags{display:none!important}.hero{background:#fff!important;color:#172f42;border-bottom:1px solid #aaa}.hero h1{color:#12394b}.process-bar{box-shadow:none}.card{border:1px solid #ccc}.ethics{position:static;margin-top:10px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7807830Z        │                                                                                        ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7808284Z     26 │ /* Theme tokens cover page, forms, data displays and all dashboard surfaces. */
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7809473Z     27 │ :root{--page-bg:#f2f6f4;--surface:#fff;--surface-soft:#f8faf9;--surface-raised:#fcfdfc;--text:#183447;--text-muted:#647987;--border:#dce7e3;--accent:#147a68;--accent-soft:#e4f3ed;--hero-start:#f7f9f6;--hero-end:#edf4f1;--hero-ink:#183447;--field-bg:#fbfcfb;--table-head:#58707c;--chart-track:#dce7e3;--shadow-soft:0 7px 22px #193d4d09;color-scheme:light}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7810417Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7810929Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7811615Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7811826Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7812079Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7812944Z     8 │ @media·print{.app-nav,.hero-art,.hero-tags{display:none!important}.hero{background:#fff!important;color:#172f42;border-bottom:1px·solid·#aaa}.hero·h1{color:#12394b}.process-bar{box-shadow:none}.card{border:1px·solid·#ccc}.ethics{position:static;margin-top:10px}}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7814077Z       │                                                                                        ----------                                                                                                                                                                     
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7814424Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7814771Z index[1].html:30:3289 lint/complexity/noImportantStyles  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7815049Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7815180Z   ! Avoid the use of the !important style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7815598Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7816031Z     28 │ html.dark{--page-bg:#0d1f29;--surface:#142c37;--surface-soft:#102732;--surface-raised:#17313c;--text...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7816610Z     29 │ html,body{background:var(--page-bg);color:var(--text)}body{transition:background-color .22s ease,col...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7817228Z   > 30 │ ...48}.dark :focus-visible{outline-color:#f0cf76!important}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7817617Z        │                                                 ^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7817948Z     31 │ </style>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7818188Z     32 │ </head>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7818392Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7818932Z   i This style reverses the cascade logic, and precedence is reversed. This could lead to having styles with higher specificity being overridden by styles with lower specificity.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7819496Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7819707Z   i Unsafe fix: Remove the style.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7819985Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7820308Z     13 │ ...48}.dark·:focus-visible{outline-color:#f0cf76!important}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7820704Z        │                                                 ---------- 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7820874Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7821171Z index[1].html:20:4336 lint/style/noDescendingSpecificity ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7821466Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7821659Z   ! Descending specificity selector found. This selector specificity is (0, 1, 1)
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7822028Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7822267Z     18 │ <style id="education-redesign">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7822983Z     19 │ :root{--ink:#183447;--muted:#647987;--navy:#12394b;--blue:#28677a;--green:#147a68;--green2:#e4f3ed;--gold:#bd9141;--paper:#f2f6f4;--white:#fff;--line:#dce7e3;--shadow:0 10px 30px #1d493010;--radius:17px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7823798Z   > 20 │ ...px}.step span{font-size:12px;color:var(--navy)}.step i{font-size:10px;color:#788b91;margin-top:2px}....
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7824272Z        │                                                   ^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7824763Z     21 │ body.dark{--paper:#0d1f29;--white:#142c37;--ink:#e1edf0;--muted:#a7bac0;--navy:#0d1f29;--line:#2e475...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7825344Z     22 │ :focus-visible{outline:3px solid #d5ae57!important;outline-offset:2px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7825865Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7826126Z   i This selector specificity is (0, 2, 1)
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7826374Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7826680Z     18 │ <style id="education-redesign">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7827424Z     19 │ :root{--ink:#183447;--muted:#647987;--navy:#12394b;--blue:#28677a;--green:#147a68;--green2:#e4f3ed;--gold:#bd9141;--paper:#f2f6f4;--white:#fff;--line:#dce7e3;--shadow:0 10px 30px #1d493010;--radius:17px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7828271Z   > 20 │ ...eyebrow{color:var(--green);font-size:12px}.hero .eyebrow i{background:var(--green)}.hero h1{color:va...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7828770Z        │                                              ^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7829287Z     21 │ body.dark{--paper:#0d1f29;--white:#142c37;--ink:#e1edf0;--muted:#a7bac0;--navy:#0d1f29;--line:#2e475...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7829944Z     22 │ :focus-visible{outline:3px solid #d5ae57!important;outline-offset:2px}
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7830274Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7830774Z   i Descending specificity selector may not be applied. Consider rearranging the order of the selectors. See MDN web docs for more details.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7831310Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7831423Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7831713Z index[1].html:34:106 lint/a11y/noSvgWithoutTitle ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7832039Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7832219Z   × Alternative text title element cannot be empty
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7832496Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7832709Z     32 │ </head>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7832977Z     33 │ <body>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7833411Z   > 34 │ ...mark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 7 30·...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7833985Z        │                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7835199Z     35 │ <nav class="app-nav" aria-label="التنقل الرئيسي"><div class="wrap navin"><span class="nav-title">مساحة الإشراف</span><div class="navlinks"><a class="active" href="#inputCard">تحليل حالة</a><a href="#results">خطة التدخل</a><a href="#impactInputs">قياس الأثر</a><a href="#board">مقارنة المدارس</a></div><span class="local-status"><i></i> قواعد محلية + AI</span></div></nav>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7836478Z     36 │ <section class="hero"><div class="wrap"><div class="hero-layout"><div class="hero-copy"><div class="...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7836890Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7837425Z   i For accessibility purposes, SVGs should have an alternative text, provided via title element. If the svg element has role="img", you should add the aria-label or aria-labelledby attribute.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7838097Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7838192Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7838481Z index[1].html:34:677 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7838756Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7838956Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7839277Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7839490Z     32 │ </head>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7839735Z     33 │ <body>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7840151Z   > 34 │ ...وضع الداكن</span></button><button class="topbtn" onclick="window.print()">طباعة التقرير</button></di...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7840614Z        │                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7841745Z     35 │ <nav class="app-nav" aria-label="التنقل الرئيسي"><div class="wrap navin"><span class="nav-title">مساحة الإشراف</span><div class="navlinks"><a class="active" href="#inputCard">تحليل حالة</a><a href="#results">خطة التدخل</a><a href="#impactInputs">قياس الأثر</a><a href="#board">مقارنة المدارس</a></div><span class="local-status"><i></i> قواعد محلية + AI</span></div></nav>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7842805Z     36 │ <section class="hero"><div class="wrap"><div class="hero-layout"><div class="hero-copy"><div class="...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7843204Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7843576Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7843978Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7844250Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7844551Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7844630Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7844952Z index[1].html:36:698 lint/a11y/noSvgWithoutTitle ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7845224Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7845393Z   × Alternative text title element cannot be empty
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7845786Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7846235Z     34 │ <header class="top"><div class="wrap topin"><div class="brand"><div class="brandmark" aria-hidden="t...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7847390Z     35 │ <nav class="app-nav" aria-label="التنقل الرئيسي"><div class="wrap navin"><span class="nav-title">مساحة الإشراف</span><div class="navlinks"><a class="active" href="#inputCard">تحليل حالة</a><a href="#results">خطة التدخل</a><a href="#impactInputs">قياس الأثر</a><a href="#board">مقارنة المدارس</a></div><span class="local-status"><i></i> قواعد محلية + AI</span></div></nav>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7848612Z   > 36 │ ...div class="compass-core"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="49"/><circle cx="60"·...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7849102Z        │                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7849439Z     37 │ <main class="main wrap">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7850355Z     38 │ <section class="card" id="inputCard"><div class="section-head"><div><div class="kicker">ابدأ بتسجيل الحالة</div><h2>بيانات المدرسة والمؤشرات</h2><p>أدخل بيانات مجم�عة فقط. لا تكتب أسماء الطلاب أو أي معلومات تعريفية عنهم.</p></div><button class="btn secondary" id="exampleBtn">جر�ب مثال�ا</button></div>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7851071Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7851606Z   i For accessibility purposes, SVGs should have an alternative text, provided via title element. If the svg element has role="img", you should add the aria-label or aria-labelledby attribute.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7852224Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7852313Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7852607Z index[1].html:38:231 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7852888Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7853097Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7853399Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7853777Z     36 │ <section class="hero"><div class="wrap"><div class="hero-layout"><div class="hero-copy"><div class="...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7854199Z     37 │ <main class="main wrap">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7855059Z   > 38 │ <section class="card" id="inputCard"><div class="section-head"><div><div class="kicker">ابدأ بتسجيل الحالة</div><h2>بيانات المدرسة والمؤشرات</h2><p>أدخل بيانات مجم�عة فقط. لا تكتب أسماء الطلاب أو أي معلومات تعريفية عنهم.</p></div><button class="btn secondary" id="exampleBtn">جر�ب مثال�ا</button></div>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7856257Z        │                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7856886Z     39 │ <div class="grid"><div class="field"><label for="school">اسم المدرسة</label><input id="school" place...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7857626Z     40 │ <div class="divider"></div><div class="section-head"><div><h2>المؤشرات الكمية</h2><p>القيمة المعروضة تتحدث تلقائي�ا عند تحريك المؤشر.</p></div></div>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7858118Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7858536Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7859020Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7859259Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7859584Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7859761Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7860071Z index[1].html:50:183 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7860410Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7860585Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7860957Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7861565Z     48 │ </div><div class="divider"></div><div class="section-head"><div><h2>سياق المدرسة <small style="color:var(--muted);font-size:12px;font-weight:normal">اختياري</small></h2></div></div>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7862359Z     49 │ <div class="grid"><div class="field"><label for="students">عدد الطلاب في الصف/المجموعة</label><input...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7863433Z   > 50 │ <div class="divider"></div><div class="section-head"><div><h2>أوزان مؤشر الخطورة</h2><p>الأوزان النسبية الافتراضية معلنة، ويمكن تعديلها. ت�طب�ع تلقائي�ا ليكون مجموعها 100%.</p></div><button class="btn plain" id="weightToggle">تعديل الأوزان</button></div><div class="weights" id="weights">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7864393Z        │                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7865033Z     51 │ <div class="weight"><label>نتائج الاختبارات <output id="wTestOut">25%</output><input type="range" id...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7865760Z     52 │ <p class="note">مؤشر الخطورة المحلي أداة تنظيمية أولية، وليس نموذج�ا تنبؤي�ا م�تحقق�ا منه. عند الضغط على...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7866126Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7866521Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7866968Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7867210Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7867484Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7867599Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7867858Z index[1].html:52:331 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7868189Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7868373Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7868697Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7869517Z     50 │ <div class="divider"></div><div class="section-head"><div><h2>أوزان مؤشر الخطورة</h2><p>الأوزان النسبية الافتراضية معلنة، ويمكن تعديلها. ت�طب�ع تلقائي�ا ليكون مجموعها 100%.</p></div><button class="btn plain" id="weightToggle">تعديل الأوزان</button></div><div class="weights" id="weights">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7870391Z     51 │ <div class="weight"><label>نتائج الاختبارات <output id="wTestOut">25%</output><input type="range" id...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7870956Z   > 52 │ ...ow" style="margin-top:17px"><button class="btn primary" id="analyzeBtn">حل�ل واقترح الحل</button><but...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7871471Z        │                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7871778Z     53 │ </section>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7872077Z     54 │ <div class="results" id="results">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7872331Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7872690Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7873167Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7873402Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7873683Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7873808Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7874073Z index[1].html:52:492 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7874363Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7874532Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7874878Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7875762Z     50 │ <div class="divider"></div><div class="section-head"><div><h2>أوزان مؤشر الخطورة</h2><p>الأوزان النسبية الافتراضية معلنة، ويمكن تعديلها. ت�طب�ع تلقائي�ا ليكون مجموعها 100%.</p></div><button class="btn plain" id="weightToggle">تعديل الأوزان</button></div><div class="weights" id="weights">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7876639Z     51 │ <div class="weight"><label>نتائج الاختبارات <output id="wTestOut">25%</output><input type="range" id...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7877265Z   > 52 │ ... hidden>إلغاء التحليل</button><button class="btn plain" id="resetBtn">مسح الحقول</button></div>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7877786Z        │                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7878177Z     53 │ </section>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7878491Z     54 │ <div class="results" id="results">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7878766Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7879161Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7879604Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7879910Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7880203Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7880332Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7880585Z index[1].html:55:180 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7880907Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7881084Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7881453Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7881693Z     53 │ </section>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7881966Z     54 │ <div class="results" id="results">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7882429Z   > 55 │ ...<div class="btnrow no-print"><button class="btn secondary" id="copyBtn">نسخ الخطة</button><button cl...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7882947Z        │                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7883474Z     56 │ <section class="card subject-card" id="subjectAnalysis"><div class="section-head"><div><div class="k...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7884079Z     57 │ <section class="card ai-card" id="aiReview" aria-live="polite"><div class="section-head"><div><div c...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7884489Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7884885Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7885333Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7885743Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7886044Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7886162Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7886467Z index[1].html:55:241 lint/a11y/useButtonType ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7886761Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7886937Z   × Provide an explicit type attribute for the button element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7887271Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7887513Z     53 │ </section>
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7887814Z     54 │ <div class="results" id="results">
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7888334Z   > 55 │ ...pyBtn">نسخ الخطة</button><button class="btn plain" onclick="window.print()">تصدير / طباعة PDF</butto...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7888799Z        │                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7889308Z     56 │ <section class="card subject-card" id="subjectAnalysis"><div class="section-head"><div><div class="k...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7889911Z     57 │ <section class="card ai-card" id="aiReview" aria-live="polite"><div class="section-head"><div><div c...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7890280Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7890723Z   i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7891144Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7891400Z   i Allowed button types are: submit, button or reset
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7891710Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7891797Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7892043Z lint ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7892321Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7892468Z   × Some warnings were emitted while running checks.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7892739Z   
+Lint and validate	Run Super-Linter	2026-12-14T16:48:55.7892942Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2153761Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2154564Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2155095Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2156184Z   "id": 61542365327,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2156524Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDX4jw",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2156867Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2157221Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2157646Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2158040Z   "context": "--> Linted: BIOME_LINT",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2158458Z   "created_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2158738Z   "updated_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2159021Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2159341Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2159582Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2159849Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2160183Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2160524Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2160875Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2161226Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2161649Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2162146Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2162657Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2163158Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2163668Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2164184Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2164630Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2165100Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2165778Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2166183Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2166442Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2166696Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2166927Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2167178Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2188202Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2319236Z ##[group]CHECKOV
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2374299Z 2026-12-14 16:48:56 [NOTICE]   Successfully linted CHECKOV
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2400983Z 2026-12-14 16:48:56 [INFO]   Stdout contents for CHECKOV:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2401354Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2401660Z github_actions scan results:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2401822Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2401970Z Passed checks: 16, Failed checks: 0, Skipped checks: 0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.2402238Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6106301Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6106786Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6107344Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6107934Z   "id": 61542366110,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6108167Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDX7ng",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6108461Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6108713Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6109142Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6109500Z   "context": "--> Linted: CHECKOV",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6109757Z   "created_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6110015Z   "updated_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6110289Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6110522Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6110765Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6110986Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6111317Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6111636Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6111902Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6112293Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6112682Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6113195Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6113672Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6114157Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6114662Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6115122Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6115706Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6116159Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6116669Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6117054Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6117272Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6117509Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6117724Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6117927Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.6136825Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.7027606Z ##[group]GITHUB_ACTIONS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:56.7082176Z 2026-12-14 16:48:56 [NOTICE]   Successfully linted GITHUB_ACTIONS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0509032Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0509804Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0510559Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0511017Z   "id": 61542367128,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0511384Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDX_mA",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0511757Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0512158Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0512710Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0513152Z   "context": "--> Linted: GITHUB_ACTIONS",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0513538Z   "created_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0513853Z   "updated_at": "2026-12-14T16:48:56Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0514159Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0514474Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0514781Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0515031Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0515588Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0515964Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0516283Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0516645Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0517050Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0517729Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0518207Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0518828Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0519334Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0519846Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0520289Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0520731Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0521241Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0521621Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0521894Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0522137Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0522361Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0522574Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0541361Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0643621Z ##[group]GITHUB_ACTIONS_ZIZMOR
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0696746Z 2026-12-14 16:48:57 [ERROR]   Errors found in GITHUB_ACTIONS_ZIZMOR
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0729049Z 2026-12-14 16:48:57 [ERROR]   Stdout contents for GITHUB_ACTIONS_ZIZMOR:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0729533Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0730364Z ^[[1m^[[91merror[unpinned-uses]^[[0m^[[1m: unpinned action reference^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0730934Z   ^[[1m^[[94m--> ^[[0m/github/workspace/.github/workflows/validate.yml:21:15
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0731301Z    ^[[1m^[[94m|^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0731629Z ^[[1m^[[94m21^[[0m ^[[1m^[[94m|^[[0m         uses: actions/checkout@v6
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0732132Z    ^[[1m^[[94m|^[[0m               ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91maction is not pinned to a hash (required by blanket policy)^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0732596Z    ^[[1m^[[94m|^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0732900Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: audit confidence → High
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0733249Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: this finding has an auto-fix
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0733785Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: audit documentation → ^[[32mhttps://docs.zizmor.sh/audits/#unpinned-uses^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0734095Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0734286Z ^[[1m^[[91merror[unpinned-uses]^[[0m^[[1m: unpinned action reference^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0734712Z   ^[[1m^[[94m--> ^[[0m/github/workspace/.github/workflows/validate.yml:27:15
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0735053Z    ^[[1m^[[94m|^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0735532Z ^[[1m^[[94m27^[[0m ^[[1m^[[94m|^[[0m         uses: super-linter/super-linter@v9.0.0
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0736133Z    ^[[1m^[[94m|^[[0m               ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91maction is not pinned to a hash (required by blanket policy)^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0736551Z    ^[[1m^[[94m|^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0736821Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: audit confidence → High
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0737273Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: this finding has an auto-fix
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0737771Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: audit documentation → ^[[32mhttps://docs.zizmor.sh/audits/#unpinned-uses^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0738102Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0738519Z ^[[32m6^[[39m findings (^[[1m^[[93m4^[[39m suppressed, ^[[91m2^[[39m unsafe fixes^[[0m): ^[[35m0^[[39m informational, ^[[36m0^[[39m low, ^[[33m0^[[39m medium, ^[[31m2^[[39m high
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0739029Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0758858Z 2026-12-14 16:48:57 [ERROR]   Stderr contents for GITHUB_ACTIONS_ZIZMOR:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0759294Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0759772Z ^[[32m INFO^[[0m ^[[2mzizmor^[[0m^[[2m:^[[0m 🌈 zizmor v1.30.1
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0760329Z ^[[32m INFO^[[0m ^[[1maudit^[[0m^[[2m:^[[0m ^[[2mzizmor^[[0m^[[2m:^[[0m 🌈 completed /github/workspace/.github/workflows/validate.yml
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.0760753Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4873220Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4874064Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4874933Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4875545Z   "id": 61542368037,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4876058Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYDJQ",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4876565Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4877005Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4877480Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4877945Z   "context": "--> Linted: GITHUB_ACTIONS_ZIZMOR",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4878297Z   "created_at": "2026-12-14T16:48:57Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4878549Z   "updated_at": "2026-12-14T16:48:57Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4878809Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4879037Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4879291Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4879584Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4879906Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4880260Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4880555Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4880916Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4881383Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4881873Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4882367Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4882871Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4883370Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4883911Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4884353Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4884802Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4885298Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4885866Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4886135Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4886390Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4886627Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4886826Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.4906649Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5035357Z ##[group]GITLEAKS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5088223Z 2026-12-14 16:48:57 [NOTICE]   Successfully linted GITLEAKS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5114423Z 2026-12-14 16:48:57 [INFO]   Stderr contents for GITLEAKS:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5114770Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5115550Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~625 bytes (625 bytes) in 7.49ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5115994Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5116396Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~0 bytes (0) in 3.13ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5116786Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5117167Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~1269 bytes (1.27 KB) in 4.6ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5117550Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5117986Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~494 bytes (494 bytes) in 4.34ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5118357Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5118744Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~73284 bytes (73.28 KB) in 108ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5119117Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5119504Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mscanned ~703 bytes (703 bytes) in 2.99ms^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5119891Z ^[[90m4:48PM^[[0m ^[[32mINF^[[0m ^[[1mno leaks found^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.5120252Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8629967Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8631123Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8631758Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8632351Z   "id": 61542368791,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8632653Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYGFw",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8632979Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8633327Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8633765Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8634165Z   "context": "--> Linted: GITLEAKS",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8634465Z   "created_at": "2026-12-14T16:48:57Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8634799Z   "updated_at": "2026-12-14T16:48:57Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8635080Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8635356Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8635859Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8636137Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8636555Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8636930Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8637277Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8637685Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8638143Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8638697Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8639237Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8639822Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8640385Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8640938Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8641442Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8641943Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8642484Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8642893Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8643168Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8643512Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8643777Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8644008Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8660205Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8838642Z ##[group]GIT_MERGE_CONFLICT_MARKERS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8890834Z 2026-12-14 16:48:57 [NOTICE]   Successfully linted GIT_MERGE_CONFLICT_MARKERS
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8916666Z 2026-12-14 16:48:57 [INFO]   Stdout contents for GIT_MERGE_CONFLICT_MARKERS:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8917202Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8918387Z No merge conflicts found in /github/workspace/.github/workflows/validate.yml /github/workspace/MostlyClearNight[1].png /github/workspace/README.md /github/workspace/federationProvider[1].json /github/workspace/index[1].html /github/workspace/windows-app-web-link[1]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:57.8919675Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2353652Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2354522Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2355110Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2356099Z   "id": 61542369649,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2356599Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYJcQ",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2357004Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2357397Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2357901Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2358412Z   "context": "--> Linted: GIT_MERGE_CONFLICT_MARKERS",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2358966Z   "created_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2359290Z   "updated_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2359601Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2359834Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2360081Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2360421Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2360752Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2361089Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2361402Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2361779Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2362187Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2362674Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2363163Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2363632Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2364132Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2364645Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2365078Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2365727Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2366226Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2366609Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2367042Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2367291Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2367557Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2367771Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2386298Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2811705Z ##[group]HTML
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2863723Z 2026-12-14 16:48:58 [NOTICE]   Successfully linted HTML
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2888105Z 2026-12-14 16:48:58 [INFO]   Stdout contents for HTML:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2888442Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2888663Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2888796Z    Config loaded: /action/lib/.automation/.htmlhintrc
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2889010Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2889127Z Scanned 0 files, no errors found (8 ms).
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.2889380Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6496967Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6497718Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6498650Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6499181Z   "id": 61542370335,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6499574Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYMHw",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6499976Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6500304Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6500822Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6501271Z   "context": "--> Linted: HTML",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6501582Z   "created_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6501948Z   "updated_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6502270Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6502566Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6502823Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6503095Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6503458Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6503790Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6504103Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6504468Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6504859Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6505389Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6506299Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6506830Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6507409Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6507896Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6508366Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6508812Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6509308Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6509724Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6509963Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6510239Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6510461Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6510656Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6531760Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6637153Z ##[group]HTML_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6691570Z 2026-12-14 16:48:58 [ERROR]   Errors found in HTML_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6722562Z 2026-12-14 16:48:58 [ERROR]   Stdout contents for HTML_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6723004Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6723273Z Checking formatting...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6723596Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6753296Z 2026-12-14 16:48:58 [ERROR]   Stderr contents for HTML_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6753731Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6754197Z [^[[33mwarn^[[39m] index[1].html
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6754615Z [^[[33mwarn^[[39m] Code style issues found in the above file. Run Prettier with --write to fix.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:58.6755019Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0609994Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0610745Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0611496Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0611962Z   "id": 61542371038,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0612317Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYO3g",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0612706Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0613074Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0613617Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0614065Z   "context": "--> Linted: HTML_PRETTIER",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0614421Z   "created_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0614839Z   "updated_at": "2026-12-14T16:48:58Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0615103Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0615361Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0615793Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0616046Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0616413Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0616749Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0617062Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0617503Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0617953Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0618494Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0619002Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0619507Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0620020Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0620503Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0620983Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0621632Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0622252Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0622711Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0622931Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0623224Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0623454Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0623668Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0641113Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0892760Z ##[group]JSCPD
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0946288Z 2026-12-14 16:48:59 [NOTICE]   Successfully linted JSCPD
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0977282Z 2026-12-14 16:48:59 [INFO]   Stdout contents for JSCPD:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0977706Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0978251Z ^[[90mNo duplicates found.^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0978993Z ^[[90m┌──────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0980254Z ^[[90m│^[[39m^[[31m Format   ^[[39m^[[90m│^[[39m^[[31m Files analyzed ^[[39m^[[90m│^[[39m^[[31m Total lines ^[[39m^[[90m│^[[39m^[[31m Total tokens ^[[39m^[[90m│^[[39m^[[31m Clones found ^[[39m^[[90m│^[[39m^[[31m Duplicated lines ^[[39m^[[90m│^[[39m^[[31m Duplicated tokens ^[[39m^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0981778Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0982820Z ^[[90m│^[[39m bash     ^[[90m│^[[39m 9              ^[[90m│^[[39m 694         ^[[90m│^[[39m 2543         ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0983742Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0984632Z ^[[90m│^[[39m markdown ^[[90m│^[[39m 1              ^[[90m│^[[39m 39          ^[[90m│^[[39m 227          ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0985768Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0986719Z ^[[90m│^[[39m markup   ^[[90m│^[[39m 1              ^[[90m│^[[39m 94          ^[[90m│^[[39m 20820        ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0987654Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0988600Z ^[[90m│^[[39m perl     ^[[90m│^[[39m 1              ^[[90m│^[[39m 168         ^[[90m│^[[39m 662          ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0989617Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0990593Z ^[[90m│^[[39m yaml     ^[[90m│^[[39m 1              ^[[90m│^[[39m 30          ^[[90m│^[[39m 107          ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0991756Z ^[[90m├──────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0992785Z ^[[90m│^[[39m ^[[1mTotal:^[[22m   ^[[90m│^[[39m 13             ^[[90m│^[[39m 1025        ^[[90m│^[[39m 24359        ^[[90m│^[[39m 0            ^[[90m│^[[39m 0 (0.00%)        ^[[90m│^[[39m 0 (0.00%)         ^[[90m│^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0993850Z ^[[90m└──────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0994358Z ^[[90mFound 0 clones.^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0994709Z ^[[90mtime: 31.585ms^[[39m
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.0995018Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.1007013Z 2026-12-14 16:48:59 [INFO]   Stderr contents for JSCPD:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.1007423Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.1007935Z Using config from /action/lib/.automation/.jscpd.json
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.1008337Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4389570Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4390430Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4391164Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4391671Z   "id": 61542371786,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4392008Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYRyg",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4392371Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4392783Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4393245Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4393722Z   "context": "--> Linted: JSCPD",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4394028Z   "created_at": "2026-12-14T16:48:59Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4394333Z   "updated_at": "2026-12-14T16:48:59Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4394728Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4394977Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4395236Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4395661Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4396023Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4396394Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4396695Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4397098Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4397534Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4398032Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4398555Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4399036Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4399530Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4400060Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4400714Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4401172Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4401731Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4402104Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4402357Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4402625Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4402851Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4403078Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4423016Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4578996Z ##[group]JSON
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.4631168Z 2026-12-14 16:48:59 [NOTICE]   Successfully linted JSON
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8404745Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8405352Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8406045Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8406448Z   "id": 61542372486,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8406705Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYUhg",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8406989Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8407274Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8407645Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8407993Z   "context": "--> Linted: JSON",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8408245Z   "created_at": "2026-12-14T16:48:59Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8408496Z   "updated_at": "2026-12-14T16:48:59Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8408806Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8409039Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8409317Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8409551Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8409914Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8410279Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8410571Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8410940Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8411339Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8411851Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8412370Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8412849Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8413350Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8413831Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8414262Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8414736Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8415242Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8415763Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8416004Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8416255Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8416502Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8416693Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8437401Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8541677Z ##[group]JSON_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8596890Z 2026-12-14 16:48:59 [ERROR]   Errors found in JSON_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8625914Z 2026-12-14 16:48:59 [ERROR]   Stdout contents for JSON_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8626418Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8626686Z Checking formatting...
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8626966Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8655100Z 2026-12-14 16:48:59 [ERROR]   Stderr contents for JSON_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8655655Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8656127Z [^[[33mwarn^[[39m] federationProvider[1].json
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8656833Z [^[[33mwarn^[[39m] Code style issues found in the above file. Run Prettier with --write to fix.
+Lint and validate	Run Super-Linter	2026-12-14T16:48:59.8657265Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3371689Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3372395Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3373114Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3373501Z   "id": 61542373154,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3373787Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYXIg",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3374591Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3374917Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3375297Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3375812Z   "context": "--> Linted: JSON_PRETTIER",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3376118Z   "created_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3376383Z   "updated_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3376671Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3377346Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3377678Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3377952Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3378347Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3378704Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3379032Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3379389Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3379833Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3380356Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3380870Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3381347Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3381834Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3382348Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3382894Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3383378Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3383856Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3384222Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3384493Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3384736Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3384952Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3385149Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3406203Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.3962863Z ##[group]MARKDOWN
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.4014727Z 2026-12-14 16:49:00 [NOTICE]   Successfully linted MARKDOWN
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7330811Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7331352Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7331852Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7332190Z   "id": 61542374128,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7332480Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYa8A",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7332741Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7333025Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7333415Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7333762Z   "context": "--> Linted: MARKDOWN",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7334044Z   "created_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7334293Z   "updated_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7334561Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7334790Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7335045Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7335355Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7335846Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7336354Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7336647Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7337007Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7337593Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7338104Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7338617Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7339109Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7339634Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7340176Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7340639Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7341091Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7341575Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7341966Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7342218Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7342468Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7342730Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7342925Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7362893Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7491754Z ##[group]MARKDOWN_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7546679Z 2026-12-14 16:49:00 [NOTICE]   Successfully linted MARKDOWN_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7571539Z 2026-12-14 16:49:00 [INFO]   Stdout contents for MARKDOWN_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7571983Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7572356Z Checking formatting...
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7572667Z All matched files use Prettier code style!
+Lint and validate	Run Super-Linter	2026-12-14T16:49:00.7572959Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0771141Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0771636Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0772535Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0772950Z   "id": 61542374760,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0773221Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYdaA",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0773484Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0773728Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0774111Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0774459Z   "context": "--> Linted: MARKDOWN_PRETTIER",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0774732Z   "created_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0775016Z   "updated_at": "2026-12-14T16:49:00Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0775266Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0775677Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0775929Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0776173Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0776506Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0776828Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0777201Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0777566Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0777994Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0778499Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0778985Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0779493Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0780003Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0780584Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0781025Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0781577Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0782066Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0782432Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0782642Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0782897Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0783123Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0783315Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0801027Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0921198Z ##[group]NATURAL_LANGUAGE
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.0974900Z 2026-12-14 16:49:01 [ERROR]   Errors found in NATURAL_LANGUAGE
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1003915Z 2026-12-14 16:49:01 [ERROR]   Stdout contents for NATURAL_LANGUAGE:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1004368Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1004489Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1004619Z /github/workspace/README.md
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1005288Z    7:125  ✓ error  Incorrect term: “website”, use “site” instead  terminology
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1005933Z   11:38   ✓ error  Incorrect term: “website”, use “site” instead  terminology
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1006203Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1006335Z ✖ 2 problems (2 errors, 0 warnings, 0 infos)
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1006655Z ✓ 2 fixable problems.
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1006907Z Try to run: $ textlint --fix [file]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.1007197Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4992606Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4993185Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4993823Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4994157Z   "id": 61542375482,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4994477Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYgOg",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4994809Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4995120Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4995661Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4996025Z   "context": "--> Linted: NATURAL_LANGUAGE",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4996343Z   "created_at": "2026-12-14T16:49:01Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4996611Z   "updated_at": "2026-12-14T16:49:01Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4996860Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4997101Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4997350Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4997595Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4997949Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4998312Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4998610Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4998966Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4999429Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.4999951Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5000431Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5000917Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5001458Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5001918Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5002375Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5002813Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5003305Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5003889Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5004254Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5004532Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5004745Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5004931Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5026959Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5533311Z ##[group]PRE_COMMIT
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.5585815Z 2026-12-14 16:49:01 [NOTICE]   Successfully linted PRE_COMMIT
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9291405Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9292017Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9292628Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9292952Z   "id": 61542376280,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9293216Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYjWA",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9293504Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9293752Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9294150Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9294530Z   "context": "--> Linted: PRE_COMMIT",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9294864Z   "created_at": "2026-12-14T16:49:01Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9295274Z   "updated_at": "2026-12-14T16:49:01Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9295689Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9295955Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9296196Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9296426Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9296801Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9297178Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9297509Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9297883Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9298389Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9298926Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9299417Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9299913Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9300434Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9300919Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9301376Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9301806Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9302297Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9302666Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9302881Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9303184Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9303394Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9303592Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:01.9322355Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0418111Z ##[group]SPELL_CODESPELL
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0471376Z 2026-12-14 16:49:02 [ERROR]   Errors found in SPELL_CODESPELL
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0501061Z 2026-12-14 16:49:02 [ERROR]   Stdout contents for SPELL_CODESPELL:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0501645Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0501975Z /github/workspace/index[1].html:89: afterW ==> after
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0502473Z /github/workspace/index[1].html:89: afterW ==> after
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.0502860Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4268383Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4268959Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4269772Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4270274Z   "id": 61542377137,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4270622Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYmsQ",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4271015Z   "state": "error",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4271394Z   "description": "Detected linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4272284Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4272733Z   "context": "--> Linted: SPELL_CODESPELL",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4273075Z   "created_at": "2026-12-14T16:49:02Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4273523Z   "updated_at": "2026-12-14T16:49:02Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4273813Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4274077Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4274326Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4274548Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4274932Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4275260Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4275789Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4276170Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4276563Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4277090Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4277582Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4278117Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4278623Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4279085Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4279547Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4280001Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4280508Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4280896Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4281129Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4281413Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4281630Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4281837Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4300034Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4650032Z ##[group]TRIVY
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4702626Z 2026-12-14 16:49:02 [NOTICE]   Successfully linted TRIVY
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4728076Z 2026-12-14 16:49:02 [INFO]   Stdout contents for TRIVY:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4728521Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4728699Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4728807Z Report Summary
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4728908Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4729380Z ┌────────┬──────┬─────────────────┬───────────────────┬─────────┐
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4729770Z │ Target │ Type │ Vulnerabilities │ Misconfigurations │ Secrets │
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4730153Z ├────────┼──────┼─────────────────┼───────────────────┼─────────┤
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4730550Z │   -    │  -   │        -        │         -         │    -    │
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4730928Z └────────┴──────┴─────────────────┴───────────────────┴─────────┘
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4731223Z Legend:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4731452Z - '-': Not scanned
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4731678Z - '0': Clean (no security findings detected)
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4731953Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4756915Z 2026-12-14 16:49:02 [INFO]   Stderr contents for TRIVY:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4757550Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4757984Z 2026-12-14T16:48:48Z	INFO	Loaded	file_path="/action/lib/.automation/trivy.yaml"
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4758545Z 2026-12-14T16:48:48Z	INFO	[vulndb] Need to update DB
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4759037Z 2026-12-14T16:48:48Z	INFO	[vulndb] Downloading vulnerability DB...
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4759701Z 2026-12-14T16:48:48Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4763831Z 46.25 MiB / 148.14 MiB [------------------>_________________________________________] 31.22% ? p/s ?96.11 MiB / 148.14 MiB [-------------------------------------->_____________________] 64.88% ? p/s ?136.92 MiB / 148.14 MiB [------------------------------------------------------>____] 92.43% ? p/s ?148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 169.52 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 169.52 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 169.52 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 158.58 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 158.58 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 158.58 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 148.35 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 148.35 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 148.35 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 138.78 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 138.78 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 138.78 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 129.82 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 129.82 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [------------------------------------------->] 100.00% 129.82 MiB p/s ETA 0s148.14 MiB / 148.14 MiB [-----------------------------------------------] 100.00% 43.19 MiB p/s 3.6s2026-12-14T16:48:53Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4767853Z 2026-12-14T16:48:53Z	INFO	[vuln] Vulnerability scanning is enabled
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4768238Z 2026-12-14T16:48:53Z	INFO	[misconfig] Misconfiguration scanning is enabled
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4768643Z 2026-12-14T16:48:53Z	INFO	[checks-client] Need to update the checks bundle
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4769046Z 2026-12-14T16:48:53Z	INFO	[checks-client] Downloading the checks bundle...
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4769554Z 234.57 KiB / 234.57 KiB [---------------------------------------------------------] 100.00% ? p/s 0s2026-12-14T16:48:55Z	INFO	[secret] Secret scanning is enabled
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4770215Z 2026-12-14T16:48:55Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln,misconfig' to disable secret scanning
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4770861Z 2026-12-14T16:48:55Z	INFO	[secret] Please see https://trivy.dev/docs/v0.74/guide/scanner/secret#recommendation for faster secret detection
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4771393Z 2026-12-14T16:48:55Z	INFO	Number of language-specific files	num=0
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4771746Z 2026-12-14T16:48:55Z	INFO	Detected config files	num=0
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4772150Z 2026-12-14T16:48:55Z	WARN	[report] Supported files for scanner(s) not found.	scanners=[vuln misconfig]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4772622Z 2026-12-14T16:48:55Z	INFO	[report] No issues detected with scanner(s).	scanners=[secret]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4772905Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4773140Z 📣 ^[[34mNotices:^[[0m
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4773426Z   - Version 0.77.0 of Trivy is now available, current version is 0.74.0
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4773653Z 
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4773866Z To suppress version checks, run Trivy scans with the --skip-version-check flag
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.4774195Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8873509Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8874101Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8874590Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8874933Z   "id": 61542377982,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8875177Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYp_g",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8875597Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8875902Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8876283Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8876804Z   "context": "--> Linted: TRIVY",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8877069Z   "created_at": "2026-12-14T16:49:02Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8877317Z   "updated_at": "2026-12-14T16:49:02Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8877601Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8877830Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8878153Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8878393Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8878721Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8879091Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8879382Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8879765Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8880172Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8880654Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8881164Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8881648Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8882133Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8882631Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8883088Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8883555Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8884036Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8884396Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8884647Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8884893Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8885130Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8885335Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.8906507Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9338663Z ##[group]YAML
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9392937Z 2026-12-14 16:49:02 [NOTICE]   Successfully linted YAML
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9416928Z 2026-12-14 16:49:02 [INFO]   Stdout contents for YAML:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9417709Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9418864Z /github/workspace/.github/workflows/validate.yml:1:1: [warning] missing document start "---" (document-start)
+Lint and validate	Run Super-Linter	2026-12-14T16:49:02.9419356Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3491135Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3491941Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3492568Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3492955Z   "id": 61542378796,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3493229Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYtLA",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3493526Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3493788Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3494156Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3494574Z   "context": "--> Linted: YAML",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3494900Z   "created_at": "2026-12-14T16:49:03Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3495158Z   "updated_at": "2026-12-14T16:49:03Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3495546Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3495816Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3496086Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3496356Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3496690Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3497006Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3497391Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3497902Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3498312Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3498818Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3499469Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3500007Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3500582Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3501079Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3501520Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3501955Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3502467Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3502847Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3503099Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3503349Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3503566Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3503784Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3522821Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3654874Z ##[group]YAML_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3708388Z 2026-12-14 16:49:03 [NOTICE]   Successfully linted YAML_PRETTIER
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3734542Z 2026-12-14 16:49:03 [INFO]   Stdout contents for YAML_PRETTIER:
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3734956Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3735276Z Checking formatting...
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3735797Z All matched files use Prettier code style!
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.3736129Z ------
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7144536Z {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7145264Z   "url": "https://api.github.com/repos/3zabod/azx/statuses/1ba56b55d0e3be2d81059923001a3a599aed6073",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7146158Z   "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7146631Z   "id": 61542379516,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7146985Z   "node_id": "SC_kwDOWTNpqs8AAAAOVDYv_A",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7147390Z   "state": "success",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7147792Z   "description": "No linting or formatting errors",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7148356Z   "target_url": "https://github.com/3zabod/azx/actions/runs/49339399712",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7148826Z   "context": "--> Linted: YAML_PRETTIER",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7149216Z   "created_at": "2026-12-14T16:49:03Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7149576Z   "updated_at": "2026-12-14T16:49:03Z",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7149930Z   "creator": {
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7150194Z     "login": "github-actions[bot]",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7150519Z     "id": 41898282,
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7150844Z     "node_id": "MDM6Qm90NDE4OTgyODI=",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7151244Z     "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7151576Z     "gravatar_id": "",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7151876Z     "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7152237Z     "html_url": "https://github.com/apps/github-actions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7152683Z     "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7153206Z     "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7153695Z     "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7154197Z     "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7154706Z     "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7155191Z     "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7155837Z     "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7156324Z     "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7156817Z     "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7157195Z     "type": "Bot",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7157599Z     "user_view_type": "public",
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7157849Z     "site_admin": false
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7158058Z   }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7158277Z }
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7179905Z ##[endgroup]
+Lint and validate	Run Super-Linter	2026-12-14T16:49:03.7237994Z 2026-12-14 16:49:03 [ERROR]   Super-linter detected linting errors
+ubuntu@sandbox:/tmp/tmp.qUBFtidJlu/azx$ 
